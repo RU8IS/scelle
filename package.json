@@ -1,0 +1,10 @@
+{
+  "name": "scelle",
+  "version": "0.1.0",
+  "description": "Finds code that ships in a release but is missing from the public source.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "bin": { "scelle": "src/cli.mjs" },
+  "scripts": { "test": "node --test" }
+}

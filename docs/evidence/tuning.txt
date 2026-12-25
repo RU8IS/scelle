@@ -1,0 +1,62 @@
+xz-5.6.0 without previous release | 205 added, 26 modified, 39 scripts examined | 2 alert(s), 2 to review, 3 low
+    100 configure [hidden-command@338 pipe-to-shell@17792 self-search@18693 substitution@18702]
+    100 m4/build-to-host.m4 [hidden-command@63 pipe-to-shell@78 self-search@86 substitution@95]
+    45 build-aux/config.sub [pipe-to-shell@1263]
+    45 m4/host-cpu-c-abi.m4 [pipe-to-shell@497]
+    30 Makefile.in [hidden-command@618]
+    30 src/liblzma/Makefile.in [hidden-command@1779]
+    30 src/Makefile.in [hidden-command@448]
+xz-5.6.0 after 5.4.6 | 205 added, 26 modified, 25 scripts examined | 2 alert(s), 0 to review, 0 low, 0 inherited
+    100 m4/build-to-host.m4 [hidden-command@63 pipe-to-shell@78 self-search@86 substitution@95]
+    95 configure [self-search@18693 substitution@18702 hidden-command@19911 pipe-to-shell@25655]
+xz-5.6.1 without previous release | 205 added, 27 modified, 39 scripts examined | 2 alert(s), 2 to review, 3 low
+    100 configure [hidden-command@338 pipe-to-shell@17785 self-search@18686 substitution@18695]
+    100 m4/build-to-host.m4 [hidden-command@63 pipe-to-shell@78 self-search@86 substitution@95]
+    45 build-aux/config.sub [pipe-to-shell@1263]
+    45 m4/host-cpu-c-abi.m4 [pipe-to-shell@497]
+    30 Makefile.in [hidden-command@618]
+    30 src/liblzma/Makefile.in [hidden-command@1779]
+    30 src/Makefile.in [hidden-command@448]
+xz-5.6.1 after 5.4.6 | 205 added, 27 modified, 25 scripts examined | 2 alert(s), 0 to review, 0 low, 0 inherited
+    100 m4/build-to-host.m4 [hidden-command@63 pipe-to-shell@78 self-search@86 substitution@95]
+    95 configure [self-search@18686 substitution@18695 hidden-command@19904 pipe-to-shell@25685]
+xz-5.6.1 without previous release | 205 added, 27 modified, 39 scripts examined | 2 alert(s), 2 to review, 3 low
+    100 configure [hidden-command@338 pipe-to-shell@17785 self-search@18686 substitution@18695]
+    100 m4/build-to-host.m4 [hidden-command@63 pipe-to-shell@78 self-search@86 substitution@95]
+    45 build-aux/config.sub [pipe-to-shell@1263]
+    45 m4/host-cpu-c-abi.m4 [pipe-to-shell@497]
+    30 Makefile.in [hidden-command@618]
+    30 src/liblzma/Makefile.in [hidden-command@1779]
+    30 src/Makefile.in [hidden-command@448]
+xz-5.6.1 after 5.6.0 | 205 added, 27 modified, 5 scripts examined | 0 alert(s), 0 to review, 0 low, 2 inherited
+    inherited: 100 configure
+    inherited: 100 m4/build-to-host.m4
+xz-5.6.2 without previous release | 117 added, 1 modified, 39 scripts examined | 0 alert(s), 3 to review, 3 low
+    65 configure [hidden-command@338 pipe-to-shell@17776]
+    45 build-aux/config.sub [pipe-to-shell@1243]
+    45 m4/host-cpu-c-abi.m4 [pipe-to-shell@486]
+    30 Makefile.in [hidden-command@617]
+    30 src/liblzma/Makefile.in [hidden-command@1779]
+    30 src/Makefile.in [hidden-command@448]
+xz-5.6.2 after 5.4.6 | 117 added, 1 modified, 34 scripts examined | 0 alert(s), 0 to review, 0 low, 0 inherited
+jq-1.7.1 without previous release | 171 added, 0 modified, 49 scripts examined | 0 alert(s), 2 to review, 4 low
+    45 config/config.sub [pipe-to-shell@1263]
+    45 modules/oniguruma/config.sub [pipe-to-shell@1236]
+    30 configure [hidden-command@342]
+    30 Makefile.in [hidden-command@1209]
+    30 modules/oniguruma/configure [hidden-command@339]
+    30 modules/oniguruma/Makefile.in [hidden-command@520]
+jq-1.7.1 after 1.7 | 171 added, 0 modified, 2 scripts examined | 0 alert(s), 0 to review, 0 low, 0 inherited
+curl-8.7.1 without previous release | 49 added, 3 modified, 36 scripts examined | 0 alert(s), 1 to review, 10 low
+    45 config.sub [pipe-to-shell@1263]
+    30 configure [hidden-command@581]
+    30 docs/libcurl/Makefile.in [hidden-command@762]
+    30 docs/Makefile.in [hidden-command@673]
+    30 include/Makefile.in [hidden-command@525]
+    30 Makefile.in [hidden-command@1288]
+    30 packages/Makefile.in [hidden-command@544]
+    30 src/Makefile.in [hidden-command@1574]
+    30 tests/certs/Makefile.in [hidden-command@598]
+    30 tests/http/Makefile.in [hidden-command@560]
+    30 tests/Makefile.in [hidden-command@578]
+curl-8.7.1 after 8.6.0 | 49 added, 3 modified, 23 scripts examined | 0 alert(s), 0 to review, 0 low, 0 inherited

@@ -1,0 +1,56 @@
+xz-5.4.6 without previous release | 203 added, 30 modified, 38 scripts examined | 0 alert(s), 3 to review, 3 low
+    65 configure [hidden-command@342 pipe-to-shell@17447]
+    45 build-aux/config.sub [pipe-to-shell@1263]
+    45 m4/host-cpu-c-abi.m4 [pipe-to-shell@496]
+    30 Makefile.in [hidden-command@642]
+    30 src/liblzma/Makefile.in [hidden-command@1765]
+    30 src/Makefile.in [hidden-command@447]
+xz-5.4.6 after 5.4.5 | 203 added, 30 modified, 3 scripts examined | 0 alert(s), 0 to review, 0 low, 0 inherited
+xz-5.6.3 without previous release | 117 added, 1 modified, 39 scripts examined | 0 alert(s), 3 to review, 3 low
+    65 configure [hidden-command@338 pipe-to-shell@18041]
+    45 build-aux/config.sub [pipe-to-shell@1408]
+    45 m4/host-cpu-c-abi.m4 [pipe-to-shell@486]
+    30 Makefile.in [hidden-command@622]
+    30 src/liblzma/Makefile.in [hidden-command@1780]
+    30 src/Makefile.in [hidden-command@454]
+xz-5.6.3 after 5.6.2 | 117 added, 1 modified, 24 scripts examined | 0 alert(s), 1 to review, 0 low, 0 inherited
+    35 build-aux/config.sub [pipe-to-shell@1408]
+expat-2.6.2 without previous release | 26 added, 0 modified, 23 scripts examined | 0 alert(s), 2 to review, 2 low
+    65 configure [hidden-command@342 pipe-to-shell@22125]
+    45 conftools/config.sub [pipe-to-shell@1284]
+    30 Makefile.in [hidden-command@671]
+    30 tests/Makefile.in [hidden-command@892]
+expat-2.6.2 after 2.6.1 | 26 added, 0 modified, 2 scripts examined | 0 alert(s), 0 to review, 0 low, 0 inherited
+pcre2-10.43 without previous release | 18 added, 0 modified, 17 scripts examined | 0 alert(s), 1 to review, 1 low
+    45 config.sub [pipe-to-shell@1258]
+    30 configure [hidden-command@335]
+pcre2-10.43 after 10.42 | 18 added, 0 modified, 5 scripts examined | 0 alert(s), 0 to review, 0 low, 0 inherited
+libarchive-3.7.3 without previous release | 237 added, 0 modified, 17 scripts examined | 0 alert(s), 1 to review, 1 low
+    45 build/autoconf/config.sub [pipe-to-shell@1263]
+    30 configure [hidden-command@342]
+libarchive-3.7.3 after 3.7.2 | 237 added, 0 modified, 8 scripts examined | 0 alert(s), 0 to review, 0 low, 0 inherited
+libffi-3.4.6 without previous release | 23 added, 1 modified, 18 scripts examined | 0 alert(s), 0 to review, 2 low
+    30 configure [hidden-command@342]
+    30 Makefile.in [hidden-command@1435]
+libffi-3.4.6 after 3.4.5 | 23 added, 1 modified, 1 scripts examined | 0 alert(s), 0 to review, 0 low, 0 inherited
+nghttp2-1.61.0 without previous release | 737 added, 1 modified, 37 scripts examined | 0 alert(s), 1 to review, 5 low
+    45 config.sub [pipe-to-shell@1263]
+    30 configure [hidden-command@342]
+    30 lib/Makefile.in [hidden-command@737]
+    30 Makefile.in [hidden-command@592]
+    30 src/Makefile.in [hidden-command@2472]
+    30 tests/Makefile.in [hidden-command@888]
+nghttp2-1.61.0 after 1.60.0 | 737 added, 1 modified, 23 scripts examined | 0 alert(s), 0 to review, 0 low, 0 inherited
+htop-3.3.0 without previous release | 12 added, 0 modified, 10 scripts examined | 0 alert(s), 1 to review, 1 low
+    45 build-aux/config.sub [pipe-to-shell@1263]
+    30 configure [hidden-command@334]
+htop-3.3.0 after 3.2.2 | 12 added, 0 modified, 4 scripts examined | 0 alert(s), 0 to review, 0 low, 0 inherited
+tmux-3.4 without previous release | 11 added, 0 modified, 10 scripts examined | 0 alert(s), 1 to review, 1 low
+    45 etc/config.sub [pipe-to-shell@309]
+    30 configure [hidden-command@321]
+tmux-3.4 after 3.3a | 11 added, 0 modified, 2 scripts examined | 0 alert(s), 0 to review, 0 low, 0 inherited
+libevent-2.1.12 without previous release | 19 added, 0 modified, 17 scripts examined | 0 alert(s), 1 to review, 1 low
+    45 build-aux/config.sub [pipe-to-shell@1233]
+    30 configure [hidden-command@329]
+libevent-2.1.12 after 2.1.11 | 19 added, 0 modified, 14 scripts examined | 0 alert(s), 1 to review, 0 low, 0 inherited
+    45 build-aux/config.sub [pipe-to-shell@1233]
